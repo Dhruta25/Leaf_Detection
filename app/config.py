@@ -1,0 +1,14 @@
+CLASS_NAMES = [
+    "Bacterial Spot",
+    "Early Blight",
+    "Late Blight",
+    "Leaf Mold",
+    "Septoria Leaf Spot",
+    "Spider Mites",
+    "Target Spot",
+    "Yellow Leaf Curl Virus",
+    "Mosaic Virus",
+    "Healthy"
+]
+
+# this file mainly used for reusable,scalable
